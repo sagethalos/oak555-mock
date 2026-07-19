@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ["DM Sans", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica", "Arial", "Noto Sans", "Liberation Sans", "sans-serif"],
+                        playfair: ["Playfair Display", "serif"],
+                    },
+                    colors: {
+                        brand: {
+                            yellow: "#92400E",
+                            dark: "#153328",
+                            gold: "#7E562E",
+                            cream: "#F2EFE9",
+                            light: "#FBF9F5",
+                            text: "#414845",
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- CSS bắt buộc cho Material Symbols -->
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            vertical-align: middle;
+        }
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <title>Home</title>
+</head>
+
+<body>
+    <!-- TopNav -->
+    <header
+        class="bg-stone-50/80 shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] border-b border-neutral-200/20 backdrop-blur-[6px] sticky top-0 z-50">
+        <nav class="mx-auto w-full max-w-[1280px] px-4 sm:px-8 lg:px-16 py-4 flex justify-between items-center">
+            <a href="/home.html">
+                <img class="size-14" src="/assets/Logo.webp" alt="Logo" />
+            </a>
+
+            <!-- Nav links -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="/home.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Home</a>
+
+                <a href="/products.html"
+                    class="pb-1 border-b-2 border-brand-gold text-brand-gold text-sm font-medium font-sans leading-4 tracking-wide">Products</a>
+                <a href="/contact-us.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Contact
+                    Us</a>
+            </div>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-4 sm:gap-6">
+                <div class="flex items-center gap-1 sm:gap-2">
+                    <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Language">
+                        <span class="material-symbols-outlined text-brand-gold text-xl">language</span>
+                    </button>
+                    <a href="/cart.html">
+                        <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Shopping cart">
+                            <span class="material-symbols-outlined text-brand-gold text-xl">shopping_bag</span>
+                        </button>
+                    </a>
+                </div>
+                <a href="/products.html">
+                    <button
+                        class="px-4 sm:px-6 py-2 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
+                        Buy Now
+                    </button>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Banner -->
+    <section
+        class="w-full min-h-[716px] bg-[radial-gradient(ellipse_114.58%_204.84%_at_100%_0%,_#FBF9F5_0%,_#F5F3EF_100%)] overflow-hidden flex justify-center items-center">
+        <div class="w-full max-w-[1280px] px-4 sm:px-8 lg:px-16 flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+            <div class="flex-1 flex flex-col items-start gap-4 sm:gap-6">
+                <div class="px-4 py-1 bg-[#2C4A3E] rounded-full">
+                    <span class="text-[#98B9A9] text-sm font-medium font-sans leading-[16.8px] tracking-[0.7px]">100%
+                        RAW & ORGANIC</span>
+                </div>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-playfair font-bold text-brand-dark leading-[1.2]">
+                    Pure Raw Shea Butter
+                </h1>
+                <p class="w-full max-w-xl text-brand-text text-base sm:text-lg font-sans leading-relaxed">
+                    Sourced directly from the West African savanna, our shea butter remains in its most potent,
+                    unrefined state to deliver maximum healing and hydration.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <div class="flex items-center gap-2 px-4 py-2 bg-[#EFEEEA] rounded-lg border border-[#DEE5E2]">
+                        <span class="material-symbols-outlined text-brand-gold text-base">eco</span>
+                        <span class="text-sm font-medium font-sans text-[#1B1C1A] tracking-[0.7px]">Fragrance
+                            Free</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-4 py-2 bg-[#EFEEEA] rounded-lg border border-[#DEE5E2]">
+                        <span class="material-symbols-outlined text-brand-gold text-base">water_drop</span>
+                        <span class="text-sm font-medium font-sans text-[#1B1C1A] tracking-[0.7px]">47-50% Fat
+                            Content</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative flex-shrink-0 px-4 sm:px-8">
+                <div class="absolute -inset-4 bg-brand-gold/10 rounded-full blur-[32px]"></div>
+                <img class="w-[300px] sm:w-[400px] lg:w-[466px] h-auto" src="/assets/Hero-banner.webp"
+                    alt="Shea Butter" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Variants -->
+    <section class="w-full max-w-[1280px] mx-auto px-4 sm:px-8 lg:px-16 py-16 sm:py-24 lg:py-[120px]">
+        <div class="text-center mb-12 lg:mb-16">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-playfair font-semibold text-brand-dark leading-[1.3]">
+                Nature's Purest Healing
+            </h2>
+            <div class="w-20 h-1 bg-brand-gold rounded-full mx-auto mt-4"></div>
+        </div>
+
+        <!-- Grid layout: 12 columns -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Large Feature Card - chiếm 8 phần (bên trái) -->
+            <div
+                class="lg:col-span-8 bg-brand-cream p-6 sm:p-8 lg:p-12 rounded-xl border border-[#DEE5E2] flex flex-col md:flex-row items-center gap-6 lg:gap-8">
+                <div class="flex-1">
+                    <h3
+                        class="text-xl sm:text-2xl lg:text-3xl font-playfair font-semibold text-brand-dark leading-[1.4]">
+                        Intense Moisturization
+                    </h3>
+                    <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2">
+                        Our shea butter creates a breathable barrier that locks in moisture for up to 24 hours. Perfect
+                        for extremely dry skin, eczema, and maintaining skin elasticity during pregnancy.
+                    </p>
+                    <ul class="mt-4 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-brand-dark text-base">check_circle</span>
+                            <span class="text-brand-dark text-sm sm:text-base font-sans">Deep Dermal Absorption</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-brand-dark text-base">check_circle</span>
+                            <span class="text-brand-dark text-sm sm:text-base font-sans">Vitamin A, E & F Enriched</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-56 h-56 overflow-hidden rounded-lg flex-shrink-0">
+                    <img class="w-full h-full object-cover" src="/assets/Product-Variant-1.webp" alt="Moisturization" />
+                </div>
+            </div>
+
+            <!-- Small Feature Card 1 - chiếm 4 phần (bên phải) -->
+            <div class="lg:col-span-4 bg-[#EAE8E4] p-6 sm:p-8 rounded-xl border border-[#DEE5E2] flex flex-col">
+                <div class="w-12 h-12 bg-brand-gold/10 rounded-full flex items-center justify-center mb-4">
+                    <span class="material-symbols-outlined text-brand-gold text-2xl">fitness_center</span>
+                </div>
+                <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">Muscle Recovery</h3>
+                <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2">
+                    Rich in triterpenes, it's traditionally used to soothe muscle aches and joint inflammation after
+                    physical exertion.
+                </p>
+            </div>
+
+            <!-- Small Feature Card 2 - chiếm 5 phần (bên trái) -->
+            <div
+                class="lg:col-span-5 bg-[#2C4A3E] p-6 sm:p-8 rounded-xl overflow-hidden relative flex flex-col justify-center">
+                <span
+                    class="absolute -right-8 -top-8 text-[160px] text-[#98B9A9]/20 rotate-12 material-symbols-outlined">handshake</span>
+                <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-[#98B9A9]">Pure Ethics</h3>
+                <p class="text-[#98B9A9]/90 text-sm sm:text-base font-sans leading-relaxed mt-2 max-w-md">
+                    Every purchase supports sustainable cooperatives in Ghana, ensuring fair wages for the women
+                    harvesters.
+                </p>
+            </div>
+
+            <!-- Medium Feature Card - chiếm 7 phần (bên phải) -->
+            <div
+                class="lg:col-span-7 bg-brand-cream p-6 sm:p-8 rounded-xl border border-[#DEE5E2] flex flex-col sm:flex-row items-center gap-6">
+                <div class="w-40 h-40 rounded-full border-4 border-white shadow-lg overflow-hidden flex-shrink-0">
+                    <img class="w-full h-full object-cover" src="/assets/Product-Variant-2.webp" alt="Heritage Batch" />
+                </div>
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">The Heritage Batch</h3>
+                    <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-1">
+                        Harvested using cold-press techniques passed down through generations. No chemicals, no hexane,
+                        no compromises.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Products -->
+    <section class="w-full bg-[#F5F3EF] py-16 sm:py-24 lg:py-[120px]">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-8 lg:px-16">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 lg:mb-12">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-playfair font-semibold text-brand-dark">Products
+                    </h2>
+                    <p class="text-brand-text text-sm sm:text-base font-sans mt-1">Pure Sheabutter for all needs—from
+                        daily care to family supply.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span
+                        class="px-3 py-1 bg-white rounded-full border border-[#DEE5E2] text-brand-text text-xs font-sans">International
+                        Shipping</span>
+                    <span
+                        class="px-3 py-1 bg-white rounded-full border border-[#DEE5E2] text-brand-text text-xs font-sans">Eco-friendly
+                        Packaging</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Lip Balm -->
+                <div class="bg-white rounded-2xl border border-[#DEE5E2] shadow-sm overflow-hidden">
+                    <div class="relative h-64 sm:h-80 bg-[#F2EFE9] overflow-hidden">
+                        <!-- Thêm object-contain để ảnh vừa khung, giữ nguyên tỷ lệ -->
+                        <img class="w-full h-full object-contain" src="/assets/Lip-Balm.webp" alt="Lip Balm" />
+                        <span
+                            class="absolute top-4 right-4 px-4 py-2 bg-white/90 rounded-full backdrop-blur-sm text-brand-gold font-bold text-sm sm:text-base">€2.95</span>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">Lip balm</h3>
+                        <p class="text-brand-text text-sm sm:text-base font-sans mt-1">50g / 1.8oz</p>
+                        <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2">The perfect size
+                            for your nightstand or travel bag. Ideal for daily facial moisturizer and hand care.</p>
+                        <a href="/product-detail-1.html">
+                            <button
+                                class="w-full mt-6 py-4 bg-brand-gold rounded-full text-white font-sans hover:brightness-95 transition flex items-center justify-center gap-2">
+                                View Product
+                            </button>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pure Sheabutter -->
+                <div class="bg-white rounded-2xl border border-[#DEE5E2] shadow-sm overflow-hidden">
+                    <div class="relative h-64 sm:h-80 bg-[#F2EFE9] overflow-hidden">
+                        <!-- Thêm object-contain để ảnh vừa khung, giữ nguyên tỷ lệ -->
+                        <img class="w-full h-full object-contain" src="/assets/Sheabutter-1.webp"
+                            alt="Pure Sheabutter" />
+                        <span
+                            class="absolute top-4 right-4 px-4 py-2 bg-white/90 rounded-full backdrop-blur-sm text-brand-gold font-bold text-sm sm:text-base">€11.95
+                            - 19.95</span>
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1 bg-brand-dark rounded-full text-white text-xs font-bold uppercase tracking-[1.2px]">BEST
+                            VALUE</span>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">Body Lotion</h3>
+                        <p class="text-brand-text text-sm sm:text-base font-sans mt-1">250g / 8.8oz - 500g / 17.6oz</p>
+                        <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2">Double the
+                            healing power. Best for full-body application, deep hair masks, and family skincare
+                            routines.</p>
+                        <a href="/product-detail-2.html">
+                            <button
+                                class="w-full mt-6 py-4 bg-brand-gold rounded-full text-white font-sans hover:brightness-95 transition flex items-center justify-center gap-2">
+                                View Product
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical specs -->
+    <section class="max-w-[1280px] mx-auto px-4 sm:px-8 lg:px-16 py-16 sm:py-24 lg:py-[120px]">
+        <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+            <img class="w-full lg:flex-1 rounded-2xl shadow-lg object-cover" src="/assets/Technical-Specs.webp"
+                alt="Technical Specifications" />
+            <div class="w-full lg:flex-1">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-playfair font-semibold text-brand-dark">Product
+                    Specification</h2>
+                <div class="mt-6 space-y-6">
+                    <div class="border-b border-[#DEE5E2] pb-4">
+                        <span class="text-brand-gold text-sm font-medium uppercase tracking-[0.7px]">INGREDIENT</span>
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark mt-1">Butyrospermum
+                            Parkii</h3>
+                        <p class="text-brand-text text-sm sm:text-base font-sans mt-1">100% Pure, unrefined, Grade A
+                            shea butter.</p>
+                    </div>
+                    <div class="border-b border-[#DEE5E2] pb-4">
+                        <span class="text-brand-gold text-sm font-medium uppercase tracking-[0.7px]">SOURCE</span>
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark mt-1">Northern Ghana
+                            Savanna</h3>
+                    </div>
+                    <div class="border-b border-[#DEE5E2] pb-4">
+                        <span class="text-brand-gold text-sm font-medium uppercase tracking-[0.7px]">CONSISTENCY</span>
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark mt-1">Solid at room
+                            temperature</h3>
+                        <p class="text-brand-text text-sm sm:text-base font-sans mt-1">Melts instantly upon contact with
+                            skin temperature.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 sm:py-16 bg-brand-cream border-t border-[#DEE5E2]/30">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-8 lg:px-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <h3 class="text-brand-dark font-playfair font-bold text-2xl leading-[33.6px]">Oak 555</h3>
+                    <p class="text-brand-text font-sans text-base leading-[26px]">
+                        Ethically sourced from Ghana,<br />refined for the world. Dedicated to<br />preserving the
+                        ancient traditions of shea harvesting.
+                    </p>
+                    <a href="#">
+                        <span class="material-symbols-outlined text-brand-gold text-xl">mail</span>
+                    </a>
+                </div>
+
+                <!-- Ghana Location -->
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Savanna Hub (Ghana)
+                    </h4>
+                    <div>
+                        <p class="text-brand-text font-sans text-base leading-[25.6px]">
+                            Plot 45, Industrial Belt<br />Tamale, Northern Region<br />Ghana
+                        </p>
+                        <p class="text-brand-gold font-sans font-bold text-base leading-[25.6px] mt-2">+233 24 000 0000
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Germany Location -->
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Quality Office
+                        (Germany)</h4>
+                    <div>
+                        <p class="text-brand-text font-sans text-base leading-[25.6px]">
+                            Lindenstraße 12<br />10117 Berlin<br />Germany
+                        </p>
+                        <p class="text-brand-gold font-sans font-bold text-base leading-[25.6px] mt-2">+49 30 000 0000
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-brand-text font-sans text-base hover:text-brand-gold transition">Privacy
+                                Policy</a></li>
+                        <li><a href="#"
+                                class="text-brand-text font-sans text-base hover:text-brand-gold transition">Impressum</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-[#DEE5E2]/20 pt-6 sm:pt-8 mt-6 sm:mt-8 text-center">
+                <p class="text-brand-text font-sans text-sm sm:text-base leading-[25.6px]">
+                    © Oak 555 Pure Sheabutter. Ethically sourced from Ghana, refined for the world.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

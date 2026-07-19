@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ["DM Sans", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica", "Arial", "Noto Sans", "Liberation Sans", "sans-serif"],
+                        playfair: ["Playfair Display", "serif"],
+                    },
+                    colors: {
+                        brand: {
+                            yellow: "#92400E",
+                            dark: "#153328",
+                            gold: "#7E562E",
+                            cream: "#F2EFE9",
+                            light: "#FBF9F5",
+                            text: "#414845",
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            vertical-align: middle;
+        }
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <title>Product Detail - Oak555</title>
+</head>
+
+<body>
+    <!-- TopNav -->
+    <header
+        class="bg-stone-50/80 shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] border-b border-neutral-200/20 backdrop-blur-[6px] sticky top-0 z-50">
+        <nav class="mx-auto w-full max-w-[1280px] px-4 sm:px-8 lg:px-16 py-4 flex justify-between items-center">
+            <a href="/home.html">
+                <img class="size-14" src="/assets/Logo.webp" alt="Logo" />
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="/home.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Home</a>
+                <a href="/products.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Products</a>
+                <a href="/contact-us.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Contact
+                    Us</a>
+            </div>
+
+            <div class="flex items-center gap-4 sm:gap-6">
+                <div class="flex items-center gap-1 sm:gap-2">
+                    <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Language">
+                        <span class="material-symbols-outlined text-brand-gold text-xl">language</span>
+                    </button>
+                    <a href="/cart.html">
+                        <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Shopping cart">
+                            <span class="material-symbols-outlined text-brand-gold text-xl">shopping_bag</span>
+                        </button>
+                    </a>
+                </div>
+                <a href="/products.html">
+                    <button
+                        class="px-4 sm:px-6 py-2 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
+                        Buy Now
+                    </button>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Detail -->
+    <main class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 lg:py-10">
+        <!-- Product Hero -->
+        <div class="bg-[#F8F6F2] rounded-2xl overflow-hidden">
+            <div class="flex flex-col lg:flex-row gap-6 lg:gap-8 p-4 sm:p-6 lg:p-10">
+                <!-- Image Gallery -->
+                <div class="lg:w-1/2 space-y-4">
+                    <div class="relative bg-brand-cream rounded-xl overflow-hidden">
+                        <img class="w-full h-auto object-cover aspect-[4/3] lg:aspect-auto" src="/assets/Lip-balm.webp"
+                            alt="Oak555 Pure Sheabutter" />
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-full p-2 shadow-sm">
+                            <span class="material-symbols-outlined text-brand-gold">eco</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-4 gap-3 sm:gap-4">
+                        <div class="bg-[#EAE8E4] rounded-lg overflow-hidden border-2 border-brand-gold">
+                            <img class="w-full h-auto aspect-square object-cover" src="/assets/Lip-balm-2.webp"
+                                alt="Thumbnail 1" />
+                        </div>
+                        <div
+                            class="bg-[#EAE8E4] rounded-lg overflow-hidden border-2 border-transparent hover:border-brand-gold/50 transition">
+                            <img class="w-full h-auto aspect-square object-cover" src="/assets/Lip-balm-3.webp"
+                                alt="Thumbnail 2" />
+                        </div>
+                        <div
+                            class="bg-[#EAE8E4] rounded-lg overflow-hidden border-2 border-transparent hover:border-brand-gold/50 transition">
+                            <img class="w-full h-auto aspect-square object-cover" src="/assets/Lip-balm-4.webp"
+                                alt="Thumbnail 3" />
+                        </div>
+                        <div
+                            class="bg-[#EAE8E4] rounded-lg overflow-hidden border-2 border-transparent hover:border-brand-gold/50 transition">
+                            <img class="w-full h-auto aspect-square object-cover" src="/assets/Lip-balm-5.webp"
+                                alt="Thumbnail 4" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="lg:w-1/2 space-y-6">
+                    <h1 class="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark leading-tight">
+                        Lip balm
+                    </h1>
+
+                    <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                        <span class="font-playfair text-xl sm:text-2xl font-semibold text-brand-gold">
+                            €2.95
+                        </span>
+                        <span class="w-px h-4 bg-[#C1C8C3]"></span>
+                        <div class="flex items-center gap-1">
+                            <span class="material-symbols-outlined text-[#F1BC8C] text-base">star</span>
+                            <span class="material-symbols-outlined text-[#F1BC8C] text-base">star</span>
+                            <span class="material-symbols-outlined text-[#F1BC8C] text-base">star</span>
+                            <span class="material-symbols-outlined text-[#F1BC8C] text-base">star</span>
+                            <span class="material-symbols-outlined text-[#F1BC8C] text-base">star</span>
+                            <span class="ml-2 text-brand-text text-sm font-medium">5 Reviews</span>
+                        </div>
+                    </div>
+
+                    <p class="text-brand-text text-base sm:text-lg leading-relaxed">
+                        100% Raw, Unrefined Grade A Shea Butter sourced<br class="hidden sm:block" />
+                        directly from the heart of the Northern Ghana<br class="hidden sm:block" />
+                        Savanna. Pure, powerful, and deeply healing.
+                    </p>
+
+                    <!-- Options -->
+                    <div class="space-y-5 pt-2">
+                        <div>
+                            <label class="text-brand-dark text-xs font-medium uppercase tracking-wider">SELECT
+                                SIZE</label>
+                            <div class="flex flex-wrap gap-3 mt-2">
+                                <button
+                                    class="px-6 py-3 bg-brand-gold/5 border-2 border-brand-gold rounded-full text-brand-gold font-bold text-sm hover:bg-brand-gold/10 transition">
+                                    50g
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                            <div>
+                                <label
+                                    class="text-brand-dark text-xs font-medium uppercase tracking-wider">QUANTITY</label>
+                                <div
+                                    class="flex items-center gap-2 mt-2 bg-brand-light rounded-full border border-[#C1C8C3] px-2 py-1">
+                                    <button
+                                        class="w-8 h-8 rounded-full hover:bg-brand-cream/50 flex items-center justify-center text-brand-gold font-medium">
+                                        -
+                                    </button>
+                                    <span class="w-12 text-center font-bold text-base">1</span>
+                                    <button
+                                        class="w-8 h-8 rounded-full hover:bg-brand-cream/50 flex items-center justify-center text-brand-gold font-medium">
+                                        +
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button
+                                class="flex-1 w-full sm:w-auto bg-brand-gold rounded-full py-3 px-8 text-white font-bold text-sm shadow-md hover:brightness-95 transition flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base">shopping_bag</span>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Heritage Badges -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 border-t border-[#DEE5E2]/30">
+                        <div class="text-center space-y-2">
+                            <div
+                                class="w-10 h-10 bg-brand-dark/10 rounded-full flex items-center justify-center mx-auto">
+                                <span class="material-symbols-outlined text-brand-dark">eco</span>
+                            </div>
+                            <p class="text-[10px] font-sans uppercase tracking-wider text-[#1B1C1A]">100% ORGANIC</p>
+                        </div>
+                        <div class="text-center space-y-2">
+                            <div
+                                class="w-10 h-10 bg-brand-dark/10 rounded-full flex items-center justify-center mx-auto">
+                                <span class="material-symbols-outlined text-brand-dark">handshake</span>
+                            </div>
+                            <p class="text-[10px] font-sans uppercase tracking-wider text-[#1B1C1A]">ETHICALLY SOURCED
+                            </p>
+                        </div>
+                        <div class="text-center space-y-2">
+                            <div
+                                class="w-10 h-10 bg-brand-dark/10 rounded-full flex items-center justify-center mx-auto">
+                                <span class="material-symbols-outlined text-brand-dark">spa</span>
+                            </div>
+                            <p class="text-[10px] font-sans uppercase tracking-wider text-[#1B1C1A]">FRAGRANCE-FREE</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Information Section -->
+        <div class="mt-8 lg:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+            <div class="space-y-4">
+                <h3 class="font-playfair text-lg font-medium text-brand-dark">Savanna Purity for your Lips</h3>
+                <p class="text-brand-text text-base leading-relaxed">
+                    Born from the heart of the West African savanna, our Shea Lip Balm is<br class="hidden xl:block" />
+                    more than just a moisturizer. It is a protective shield against harsh<br class="hidden xl:block" />
+                    winds and urban pollution. We use unrefined shea butter, retaining its<br class="hidden xl:block" />
+                    natural vitamins A, E and F, which are essential for skin regeneration.
+                </p>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-brand-gold text-base mt-0.5">check_circle</span>
+                        <span class="text-brand-text">No artificial fragrances or colors</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-brand-gold text-base mt-0.5">check_circle</span>
+                        <span class="text-brand-text">Deep nourishment for cracked skin</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-brand-gold text-base mt-0.5">check_circle</span>
+                        <span class="text-brand-text">Beeswax creates a long-lasting barrier</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bg-brand-cream rounded-xl p-6 sm:p-8 border border-[#DEE5E2]/30">
+                <h4 class="text-brand-gold text-xs font-sans uppercase tracking-[0.1em] mb-4">THE FORMULA</h4>
+                <div class="space-y-4">
+                    <div>
+                        <p class="font-bold text-brand-dark">Butyrospermum Parkii</p>
+                        <p class="text-brand-text italic">Pure Shea Butter</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-brand-dark">Cera Alba</p>
+                        <p class="text-brand-text italic">Natural Beeswax</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-brand-dark">Cocos Nucifera</p>
+                        <p class="text-brand-text italic">Coconut Oil</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Review Section -->
+    <section class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <div class="flex flex-col lg:flex-row gap-8 lg:gap-10">
+            <!-- Review List -->
+            <div class="lg:w-1/2 space-y-6">
+                <h4 class="text-brand-dark font-bold text-base border-b border-[#DEE5E2]/20 pb-3">Recent Stories</h4>
+
+                <!-- Review 1 -->
+                <div class="border-b border-[#DEE5E2]/10 pb-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <div>
+                            <p class="font-bold text-brand-dark">Ulla</p>
+                            <div class="flex items-center gap-0.5 mt-1">
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                            </div>
+                        </div>
+                        <span class="text-brand-text/60 text-sm">2w ago</span>
+                    </div>
+                    <p class="text-brand-text text-base leading-relaxed">
+                        This is the only balm that actually heals my lips in the winter. The<br
+                            class="hidden sm:block" />
+                        texture is so rich but not sticky.
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="border-b border-[#DEE5E2]/10 pb-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <div>
+                            <p class="font-bold text-brand-dark">Verena</p>
+                            <div class="flex items-center gap-0.5 mt-1">
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                            </div>
+                        </div>
+                        <span class="text-brand-text/60 text-sm">1m ago</span>
+                    </div>
+                    <p class="text-brand-text text-base leading-relaxed">
+                        Genau so eine Sheabutter habe ich gesucht, unraffiniert und natürlich erhalten. Nachdem
+                        ich schon einige Sheabutter ausprobiert habe, kann ich sagen, dass diese hier von ...
+                        <span class="text-brand-gold font-medium cursor-pointer">Read more</span>
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="border-b border-[#DEE5E2]/10 pb-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <div>
+                            <p class="font-bold text-brand-dark">Sina</p>
+                            <div class="flex items-center gap-0.5 mt-1">
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-sm">star</span>
+                            </div>
+                        </div>
+                        <span class="text-brand-text/60 text-sm">1m ago</span>
+                    </div>
+                    <p class="text-brand-text text-base leading-relaxed">
+                        The scent is subtle and natural, exactly what I was looking for. It actually<br
+                            class="hidden sm:block" />
+                        absorbs and hydrates.
+                    </p>
+                    <div class="mt-3 w-16 h-16 rounded-lg border border-[#DEE5E2]/20 overflow-hidden">
+                        <img class="w-full h-full object-cover" src="/assets/Lip-balm.webp" alt="User review photo" />
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="flex items-center justify-between pt-2">
+                    <div class="flex items-center gap-1">
+                        <button
+                            class="w-8 h-8 rounded-md bg-brand-gold text-white text-sm font-medium hover:bg-brand-gold/90 transition">
+                            1
+                        </button>
+                        <button
+                            class="w-8 h-8 rounded-md text-brand-text/60 text-sm font-medium hover:bg-[#DEE5E2]/10 transition">
+                            2
+                        </button>
+                        <button
+                            class="w-8 h-8 rounded-md text-brand-text/60 text-sm font-medium hover:bg-[#DEE5E2]/10 transition">
+                            3
+                        </button>
+                        <span class="text-brand-text/40 px-1">...</span>
+                        <button
+                            class="w-8 h-8 rounded-md text-brand-text/60 text-sm font-medium hover:bg-[#DEE5E2]/10 transition">
+                            8
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="lg:w-1/2 space-y-6">
+                <!-- Customer Satisfaction -->
+                <div class="bg-brand-cream rounded-xl p-6 sm:p-8 border border-[#DEE5E2]/20">
+                    <h3 class="font-playfair text-base text-brand-dark mb-4">Customer Satisfaction</h3>
+                    <div class="flex items-center gap-4">
+                        <span class="text-brand-gold text-4xl sm:text-5xl font-bold">5.0</span>
+                        <div>
+                            <div class="flex items-center gap-0.5">
+                                <span class="material-symbols-outlined text-brand-gold text-xl">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-xl">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-xl">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-xl">star</span>
+                                <span class="material-symbols-outlined text-brand-gold text-xl">star</span>
+                            </div>
+                            <p class="text-brand-text text-sm">8 Authentic Reviews</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-[#DEE5E2]/20">
+                        <div class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-brand-gold">verified</span>
+                            <span class="font-bold text-brand-dark">98% Recommended</span>
+                        </div>
+                        <p class="text-brand-text text-sm mt-1">Trusted by our global heritage community.</p>
+                    </div>
+                </div>
+
+                <!-- Write a Review -->
+                <div class="bg-[#F5F3EF] rounded-xl p-6 sm:p-8 border border-[#DEE5E2]/20">
+                    <h3 class="font-playfair text-base text-brand-dark mb-4">Write a Review</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="font-bold text-brand-dark text-sm block mb-1.5">Full Name</label>
+                            <input type="text" placeholder="e.g. Kofi Mensah"
+                                class="w-full px-4 py-3 bg-white rounded-lg border border-[#727974] text-sm focus:outline-none focus:border-brand-gold transition" />
+                        </div>
+                        <div>
+                            <label class="font-bold text-brand-dark text-sm block mb-1.5">Your Rating</label>
+                            <div class="flex items-center gap-0.5">
+                                <span
+                                    class="material-symbols-outlined text-[#F1BC8C] text-2xl cursor-pointer hover:scale-110 transition">star</span>
+                                <span
+                                    class="material-symbols-outlined text-[#F1BC8C] text-2xl cursor-pointer hover:scale-110 transition">star</span>
+                                <span
+                                    class="material-symbols-outlined text-[#F1BC8C] text-2xl cursor-pointer hover:scale-110 transition">star</span>
+                                <span
+                                    class="material-symbols-outlined text-[#F1BC8C] text-2xl cursor-pointer hover:scale-110 transition">star</span>
+                                <span
+                                    class="material-symbols-outlined text-[#F1BC8C] text-2xl cursor-pointer hover:scale-110 transition">star</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="font-bold text-brand-dark text-sm block mb-1.5">Your Experience</label>
+                            <textarea rows="4" placeholder="Tell us how it feels on your skin..."
+                                class="w-full px-4 py-3 bg-white rounded-lg border border-[#727974] text-sm focus:outline-none focus:border-brand-gold transition resize-none"></textarea>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                            <button type="button"
+                                class="flex items-center gap-2 text-brand-gold font-bold text-sm hover:opacity-75 transition">
+                                <span class="material-symbols-outlined text-base">add_photo_alternate</span>
+                                Add Photos
+                            </button>
+                            <button type="submit"
+                                class="w-full sm:flex-1 bg-brand-gold rounded-full py-3.5 text-white font-medium text-sm shadow-sm hover:brightness-95 transition">
+                                Submit Story
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 sm:py-16 bg-brand-cream border-t border-[#DEE5E2]/30">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-8 lg:px-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+                <div class="space-y-4">
+                    <h3 class="text-brand-dark font-playfair font-bold text-2xl leading-[33.6px]">Oak 555</h3>
+                    <p class="text-brand-text font-sans text-base leading-[26px]">
+                        Ethically sourced from Ghana,<br />refined for the world. Dedicated to<br />preserving the
+                        ancient traditions of shea harvesting.
+                    </p>
+                    <a href="#">
+                        <span class="material-symbols-outlined text-brand-gold text-xl">mail</span>
+                    </a>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Savanna Hub (Ghana)
+                    </h4>
+                    <div>
+                        <p class="text-brand-text font-sans text-base leading-[25.6px]">
+                            Plot 45, Industrial Belt<br />Tamale, Northern Region<br />Ghana
+                        </p>
+                        <p class="text-brand-gold font-sans font-bold text-base leading-[25.6px] mt-2">+233 24 000 0000
+                        </p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Quality Office
+                        (Germany)</h4>
+                    <div>
+                        <p class="text-brand-text font-sans text-base leading-[25.6px]">
+                            Lindenstraße 12<br />10117 Berlin<br />Germany
+                        </p>
+                        <p class="text-brand-gold font-sans font-bold text-base leading-[25.6px] mt-2">+49 30 000 0000
+                        </p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-brand-dark font-playfair text-lg font-semibold leading-[27px]">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#"
+                                class="text-brand-text font-sans text-base hover:text-brand-gold transition">Privacy
+                                Policy</a></li>
+                        <li><a href="#"
+                                class="text-brand-text font-sans text-base hover:text-brand-gold transition">Impressum</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-[#DEE5E2]/20 pt-6 sm:pt-8 mt-6 sm:mt-8 text-center">
+                <p class="text-brand-text font-sans text-sm sm:text-base leading-[25.6px]">
+                    &copy; Oak 555 Pure Sheabutter. Ethically sourced from Ghana, refined for the world.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
