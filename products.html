@@ -59,7 +59,7 @@
                 <img class="size-14" src="assets/Logo.webp" alt="Logo" />
             </a>
 
-            <!-- Nav links -->
+            <!-- Desktop Navigation -->
             <div class="hidden md:flex items-center gap-8">
                 <a href="index.html"
                     class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Home</a>
@@ -70,26 +70,59 @@
                     Us</a>
             </div>
 
-            <!-- Actions -->
             <div class="flex items-center gap-4 sm:gap-6">
                 <div class="flex items-center gap-1 sm:gap-2">
-                    <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Language">
-                        <span class="material-symbols-outlined text-brand-gold text-xl">language</span>
-                    </button>
+                    <!-- Language toggle buttons -->
+                    <div
+                        class="flex items-center gap-1 bg-white/50 rounded-full p-1 shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]">
+                        <button
+                            class="px-3 py-1.5 text-xs font-bold font-sans rounded-full transition text-brand-gold bg-brand-cream/50 hover:bg-brand-cream"
+                            aria-label="English" data-lang="en">EN</button>
+                        <span class="text-zinc-300 text-xs font-light">|</span>
+                        <button
+                            class="px-3 py-1.5 text-xs font-bold font-sans rounded-full transition text-zinc-400 hover:bg-brand-cream/50 hover:text-brand-gold"
+                            aria-label="Deutsch" data-lang="de">DE</button>
+                    </div>
                     <a href="cart.html">
                         <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Shopping cart">
                             <span class="material-symbols-outlined text-brand-gold text-xl">shopping_bag</span>
                         </button>
                     </a>
                 </div>
-                <a href="products.html">
+                <a href="products.html" class="hidden sm:inline-block">
                     <button
                         class="px-4 sm:px-6 py-2 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
                         Buy Now
                     </button>
                 </a>
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuToggle" class="md:hidden p-2 rounded-full hover:bg-brand-cream/50 transition"
+                    aria-label="Toggle menu">
+                    <span class="material-symbols-outlined text-brand-gold text-2xl">menu</span>
+                </button>
             </div>
         </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu"
+            class="md:hidden hidden bg-stone-50/95 backdrop-blur-[6px] border-t border-neutral-200/20 px-4 py-4">
+            <div class="flex flex-col space-y-3">
+                <a href="index.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition py-2 px-3 rounded-lg hover:bg-brand-cream/30">Home</a>
+                <a href="products.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition py-2 px-3 rounded-lg hover:bg-brand-cream/30">Products</a>
+                <a href="contact-us.html"
+                    class="text-brand-gold text-sm font-medium font-sans leading-4 tracking-wide py-2 px-3 rounded-lg hover:bg-brand-cream/30 border-l-2 border-brand-gold pl-3">Contact
+                    Us</a>
+                <!-- Mobile Buy Now button -->
+                <a href="products.html" class="sm:hidden pt-2">
+                    <button
+                        class="w-full px-4 py-2.5 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
+                        Buy Now
+                    </button>
+                </a>
+            </div>
+        </div>
     </header>
 
     <!-- Product Banner -->
@@ -102,10 +135,10 @@
                         RAW & NATURAL</span>
                 </div>
                 <h1 class="text-3xl sm:text-4xl md:text-5xl font-playfair font-bold text-brand-dark leading-[1.2]">
-                    Pure Raw Shea Butter
+                    Pure Raw Sheabutter
                 </h1>
                 <p class="w-full max-w-xl text-brand-text text-base sm:text-lg font-sans leading-relaxed">
-                    Sourced directly from the West African savanna, our shea butter remains in its most potent,
+                    Sourced directly from the West African savanna, our Sheabutter remains in its most potent,
                     unrefined state to deliver maximum nourishment and hydration.
                 </p>
                 <div class="flex flex-wrap gap-3 pt-2">
@@ -124,7 +157,7 @@
             <div class="relative flex-shrink-0 px-4 sm:px-8">
                 <div class="absolute -inset-4 bg-brand-gold/10 rounded-full blur-[32px]"></div>
                 <img class="w-[300px] sm:w-[400px] lg:w-[466px] h-auto" src="assets/Hero-banner.webp"
-                    alt="Shea Butter" />
+                    alt="Sheabutter" />
             </div>
         </div>
     </section>
@@ -149,7 +182,7 @@
                         Intense Moisturization
                     </h3>
                     <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2">
-                        Our pure shea butter creates a breathable barrier that locks in long-lasting moisture. It
+                        Our pure Sheabutter creates a breathable barrier that locks in long-lasting moisture. It
                         provides ultimate relief for extremely dry skin and perfectly maintains elasticity during
                         pregnancy.
                     </p>
@@ -218,8 +251,8 @@
                 <div>
                     <h2 class="text-2xl sm:text-3xl lg:text-4xl font-playfair font-semibold text-brand-dark">Products
                     </h2>
-                    <p class="text-brand-text text-sm sm:text-base font-sans mt-1">Pure Sheabutter for all needs—from
-                        daily care to family supply.</p>
+                    <p class="text-brand-text text-sm sm:text-base font-sans mt-1">Pure Sheabutter for everyday care —
+                        the perfect jar for the whole family.</p>
                 </div>
                 <div class="flex flex-wrap gap-2">
                     <span
@@ -282,6 +315,46 @@
                         </a>
                     </div>
                 </div>
+
+                <!-- Pure Sheabutter -->
+                <div class="bg-white rounded-2xl border border-[#DEE5E2] shadow-sm overflow-hidden">
+                    <div class="relative h-64 sm:h-80 bg-[#F2EFE9] overflow-hidden">
+                        <!-- Thêm object-contain để ảnh vừa khung, giữ nguyên tỷ lệ -->
+                        <img class="w-full h-full object-contain" src="assets/Upcoming1.webp" alt="Pure Sheabutter" />
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1 bg-brand-dark rounded-full text-white text-xs font-bold uppercase tracking-[1.2px]">COMING
+                            SOON</span>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">Royal Shea</h3>
+                        <p class="text-brand-gold font-medium text-sm sm:text-base font-sans mt-1">The Ultimate Family Care</p>
+                        <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2"> Pure, unrefined,
+                            and exquisite in its signature yellow and white design. This premium body butter delivers
+                            long-lasting deep moisture and gentle soothing relief, making it the ultimate daily
+                            nourishing choice for all skin types and the entire family.</p>
+                        
+                    </div>
+                </div>
+
+                <!-- Pure Sheabutter -->
+                <div class="bg-white rounded-2xl border border-[#DEE5E2] shadow-sm overflow-hidden">
+                    <div class="relative h-64 sm:h-80 bg-[#F2EFE9] overflow-hidden">
+                        <!-- Thêm object-contain để ảnh vừa khung, giữ nguyên tỷ lệ -->
+                        <img class="w-full h-full object-contain" src="assets/Upcoming2.webp" alt="Pure Sheabutter" />
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1 bg-brand-dark rounded-full text-white text-xs font-bold uppercase tracking-[1.2px]">COMING
+                            SOON</span>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark">Oud Reserve</h3>
+                        <p class="text-brand-gold font-medium text-sm sm:text-base font-sans mt-1">Your New Golden Ritual</p>
+                        <p class="text-brand-text text-sm sm:text-base font-sans leading-relaxed mt-2"> A premium blend
+                            of deep nourishment and luxury aromatherapy, wrapped in a bold yellow and black aesthetic.
+                            It provides exceptional, long-lasting moisture for the whole family while infusing the skin
+                            with a rich, sophisticated Oud aroma for a truly elevated self-care experience.</p>
+                        
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -300,7 +373,7 @@
                         <h3 class="text-xl sm:text-2xl font-playfair font-semibold text-brand-dark mt-1">Butyrospermum
                             Parkii</h3>
                         <p class="text-brand-text text-sm sm:text-base font-sans mt-1">100% pure, unrefined,
-                            cold-pressed shea butter.</p>
+                            cold-pressed Sheabutter.</p>
                     </div>
                     <div class="border-b border-[#DEE5E2] pb-4">
                         <span class="text-brand-gold text-sm font-medium uppercase tracking-[0.7px]">SOURCE</span>
@@ -389,6 +462,55 @@
             // Tìm tất cả icon và thêm class notranslate
             document.querySelectorAll('.material-symbols-outlined').forEach(function (el) {
                 el.classList.add('notranslate');
+            });
+        });
+
+        // Language toggle functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const langButtons = document.querySelectorAll('[data-lang]');
+            let currentLang = 'en';
+
+            function updateLanguage(lang) {
+                currentLang = lang;
+                langButtons.forEach(btn => {
+                    const isActive = btn.dataset.lang === lang;
+                    btn.classList.toggle('text-brand-gold', isActive);
+                    btn.classList.toggle('bg-brand-cream/50', isActive);
+                    btn.classList.toggle('text-zinc-400', !isActive);
+                    btn.classList.toggle('hover:bg-brand-cream/50', !isActive);
+                    btn.classList.toggle('hover:text-brand-gold', !isActive);
+                });
+                console.log('Language switched to:', lang);
+            }
+
+            langButtons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const lang = this.dataset.lang;
+                    if (lang !== currentLang) {
+                        updateLanguage(lang);
+                    }
+                });
+            });
+
+            // Mobile menu toggle
+            const menuToggle = document.getElementById('mobileMenuToggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            menuToggle.addEventListener('click', function () {
+                const isOpen = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                // Update icon
+                const icon = this.querySelector('.material-symbols-outlined');
+                icon.textContent = isOpen ? 'close' : 'menu';
+            });
+
+            // Close mobile menu when clicking a link
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    const icon = menuToggle.querySelector('.material-symbols-outlined');
+                    icon.textContent = 'menu';
+                });
             });
         });
     </script>

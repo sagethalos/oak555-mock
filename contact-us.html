@@ -58,6 +58,7 @@
                 <img class="size-14" src="assets/Logo.webp" alt="Logo" />
             </a>
 
+            <!-- Desktop Navigation -->
             <div class="hidden md:flex items-center gap-8">
                 <a href="index.html"
                     class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition">Home</a>
@@ -70,30 +71,64 @@
 
             <div class="flex items-center gap-4 sm:gap-6">
                 <div class="flex items-center gap-1 sm:gap-2">
-                    <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Language">
-                        <span class="material-symbols-outlined text-brand-gold text-xl">language</span>
-                    </button>
+                    <!-- Language toggle buttons -->
+                    <div
+                        class="flex items-center gap-1 bg-white/50 rounded-full p-1 shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]">
+                        <button
+                            class="px-3 py-1.5 text-xs font-bold font-sans rounded-full transition text-brand-gold bg-brand-cream/50 hover:bg-brand-cream"
+                            aria-label="English" data-lang="en">EN</button>
+                        <span class="text-zinc-300 text-xs font-light">|</span>
+                        <button
+                            class="px-3 py-1.5 text-xs font-bold font-sans rounded-full transition text-zinc-400 hover:bg-brand-cream/50 hover:text-brand-gold"
+                            aria-label="Deutsch" data-lang="de">DE</button>
+                    </div>
                     <a href="cart.html">
                         <button class="p-2 rounded-full hover:bg-brand-cream/50 transition" aria-label="Shopping cart">
                             <span class="material-symbols-outlined text-brand-gold text-xl">shopping_bag</span>
                         </button>
                     </a>
                 </div>
-                <a href="products.html">
+                <a href="products.html" class="hidden sm:inline-block">
                     <button
                         class="px-4 sm:px-6 py-2 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
                         Buy Now
                     </button>
                 </a>
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuToggle" class="md:hidden p-2 rounded-full hover:bg-brand-cream/50 transition"
+                    aria-label="Toggle menu">
+                    <span class="material-symbols-outlined text-brand-gold text-2xl">menu</span>
+                </button>
             </div>
         </nav>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu"
+            class="md:hidden hidden bg-stone-50/95 backdrop-blur-[6px] border-t border-neutral-200/20 px-4 py-4">
+            <div class="flex flex-col space-y-3">
+                <a href="index.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition py-2 px-3 rounded-lg hover:bg-brand-cream/30">Home</a>
+                <a href="products.html"
+                    class="text-zinc-700 text-sm font-medium font-sans leading-4 tracking-wide hover:text-brand-gold transition py-2 px-3 rounded-lg hover:bg-brand-cream/30">Products</a>
+                <a href="contact-us.html"
+                    class="text-brand-gold text-sm font-medium font-sans leading-4 tracking-wide py-2 px-3 rounded-lg hover:bg-brand-cream/30 border-l-2 border-brand-gold pl-3">Contact
+                    Us</a>
+                <!-- Mobile Buy Now button -->
+                <a href="products.html" class="sm:hidden pt-2">
+                    <button
+                        class="w-full px-4 py-2.5 bg-brand-gold rounded-full shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] text-white text-sm font-bold font-sans leading-4 tracking-wide hover:brightness-95 transition">
+                        Buy Now
+                    </button>
+                </a>
+            </div>
+        </div>
     </header>
 
     <!-- Contact Hero & Form Section -->
     <section class="relative min-h-[921px] py-24 md:py-[184px] overflow-hidden flex items-center justify-center">
         <!-- Background -->
         <div class="absolute inset-0 w-full h-full opacity-80">
-            <img class="w-full h-full object-cover" src="assets/Contact-Banner.webp" alt="Contact Banner" />
+            <img class="w-full h-full object-fit" src="assets/Contact-Banner.webp" alt="Contact Banner" />
         </div>
 
         <!-- Content Container -->
@@ -219,8 +254,8 @@
                     Global Reach
                 </h2>
                 <p class="text-brand-text font-sans text-base leading-[1.6] max-w-[480px]">
-                    We bridge continents to bring you the purest Shea Butter—from West Africa to the precise standards
-                    of European skincare. As a trusted supplier, we deliver premium, 100% natural Shea Butter to
+                    We bridge continents to bring you the purest Sheabutter—from West Africa to the precise standards
+                    of European skincare. As a trusted supplier, we deliver premium, 100% natural Sheabutter to
                     retailers, spas, pharmacies, and distributors across Europe and the Middle East. Contact our B2B
                     team today to explore partnership opportunities.
                 </p>
@@ -305,6 +340,55 @@
             // Tìm tất cả icon và thêm class notranslate
             document.querySelectorAll('.material-symbols-outlined').forEach(function (el) {
                 el.classList.add('notranslate');
+            });
+        });
+
+        // Language toggle functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const langButtons = document.querySelectorAll('[data-lang]');
+            let currentLang = 'en';
+
+            function updateLanguage(lang) {
+                currentLang = lang;
+                langButtons.forEach(btn => {
+                    const isActive = btn.dataset.lang === lang;
+                    btn.classList.toggle('text-brand-gold', isActive);
+                    btn.classList.toggle('bg-brand-cream/50', isActive);
+                    btn.classList.toggle('text-zinc-400', !isActive);
+                    btn.classList.toggle('hover:bg-brand-cream/50', !isActive);
+                    btn.classList.toggle('hover:text-brand-gold', !isActive);
+                });
+                console.log('Language switched to:', lang);
+            }
+
+            langButtons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const lang = this.dataset.lang;
+                    if (lang !== currentLang) {
+                        updateLanguage(lang);
+                    }
+                });
+            });
+
+            // Mobile menu toggle
+            const menuToggle = document.getElementById('mobileMenuToggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            menuToggle.addEventListener('click', function () {
+                const isOpen = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                // Update icon
+                const icon = this.querySelector('.material-symbols-outlined');
+                icon.textContent = isOpen ? 'close' : 'menu';
+            });
+
+            // Close mobile menu when clicking a link
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    const icon = menuToggle.querySelector('.material-symbols-outlined');
+                    icon.textContent = 'menu';
+                });
             });
         });
     </script>
